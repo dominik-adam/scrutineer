@@ -1,0 +1,16 @@
+{
+  "slug": "scrutineer",
+  "title": "scrutineer",
+  "tagline": "CI-first LLM evaluation tool that fails PRs when quality drops",
+  "status": "planned",
+  "stack": [
+    "Python",
+    "GitHub Actions",
+    "SQLite"
+  ],
+  "demo_url": null,
+  "repo_url": "https://github.com/dominik-adam/scrutineer",
+  "status_key": "scrutineer",
+  "headline_metric": null,
+  "order": 50
+}
