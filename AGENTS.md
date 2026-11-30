@@ -45,7 +45,7 @@ its own; integrations with sibling repos are optional and documented.
 - Python: 3.12+, `uv`, `ruff` (lint + format), `mypy --strict` or `pyright`, `pytest`.
   TypeScript: `strict`, ESLint, Prettier, Vitest. Java: Gradle, JUnit 5, Spotless.
 - Config via environment variables; commit `.env.example`, never `.env` or secrets.
-- Docker images are built in CI and pushed to GHCR; the VPS never builds. Deployment goes through the
+- Docker images are built in CI **for `linux/arm64` (the VPS is ARM)** and pushed to GHCR; the VPS never builds. Deployment goes through the
   reusable workflow in the `infra` repo.
 - `portfolio.json` at the repo root stays up to date (feeds the gallery card; schema in the
   `dominikadam.sk` repo). Update `headline_metric` when real results exist.
